@@ -40,9 +40,9 @@
           <h2>Listings</h2>
           <p>All available properties — filter and contact us.</p>
         </div>
-        <div class="" aria-label="Property search" style="display:flex; gap:10px; align-items:center;">
+        <div class="listings-search" aria-label="Property search">
          <form id="searchForm" class="" onsubmit="rechercher(event); return false;">
-              <div class="search-row" style="display: flex;align-items: center;">
+              <div class="search-row">
                 <div class="field">
                   <label for="quartier">Neighborhood</label>
                   <select id="quartier" name="quartier">
@@ -79,15 +79,15 @@
                   </select>
                 </div>
 
-                <button class="btn primary" type="submit" aria-label="Search" style="margin-top:1em;">
+                <button class="btn primary" type="submit" aria-label="Search">
                   Search
                 </button>
               </div>
             </form>
-            <button class="btn small ghost" id="resetBtn" type="button" onclick="reinit()" style="margin-top:1em;">
+            <button class="btn small ghost" id="resetBtn" type="button" onclick="reinit()">
               Reset
             </button>
-            <label class="currency-control" style="margin-top:1em;">
+            <label class="currency-control">
               <span>Show prices in</span>
               <select id="currencySelect" aria-label="Currency selection">
                 <option value="THB">THB ฿</option>

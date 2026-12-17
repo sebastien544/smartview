@@ -40,9 +40,9 @@
           <h2>Annonces</h2>
           <p>Tous les biens disponibles — filtrez et contactez-nous.</p>
         </div>
-        <div class="" aria-label="Recherche de biens" style="display:flex; gap:10px; align-items:center;">
+        <div class="listings-search" aria-label="Recherche de biens">
          <form id="searchForm" class="" onsubmit="rechercher(event); return false;">
-              <div class="search-row" style="display: flex;align-items: center;">
+              <div class="search-row">
                 <div class="field">
                   <label for="quartier">Quartier</label>
                   <select id="quartier" name="quartier">
@@ -79,15 +79,15 @@
                   </select>
                 </div>
 
-                <button class="btn primary" type="submit" aria-label="Rechercher" style="margin-top:1em;">
+                <button class="btn primary" type="submit" aria-label="Rechercher">
                   Rechercher
                 </button>
               </div>
             </form>
-            <button class="btn small ghost" id="resetBtn" type="button" onclick="reinit()" style="margin-top:1em;">
+            <button class="btn small ghost" id="resetBtn" type="button" onclick="reinit()">
               Réinitialiser
             </button>
-            <label class="currency-control" style="margin-top:1em;">
+            <label class="currency-control">
               <span>Afficher les prix en</span>
               <select id="currencySelect" aria-label="Sélection de la devise">
                 <option value="THB">THB ฿</option>
