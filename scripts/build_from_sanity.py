@@ -124,7 +124,8 @@ def to_site_json(p, lang):
         item["location"] = {"label": label, "coordinates": {"lat": location["lat"], "lng": location["lng"]}}
     else:
         item["location"] = {"label": label}
-    if p.get("status") == "vendu":
+    # "loue" (Loué) = bien en location déjà pris ; affiché comme "Vendu" mais libellé "Loué"/"Rented"
+    if p.get("status") in ("vendu", "loue"):
         item["sold"] = True
     return item
 
@@ -184,6 +185,13 @@ def render_page(template, p, lang, i18n):
         },
     }
     jsonld["about"] = {k: v for k, v in jsonld["about"].items() if v is not None}
+    if item["transaction"] == "location":
+        # Loyer mensuel : le prix est par mois, pas un prix de vente
+        jsonld["offers"]["businessFunction"] = "http://purl.org/goodrelations/v1#LeaseOut"
+        jsonld["offers"]["priceSpecification"] = {
+            "@type": "UnitPriceSpecification", "price": item["price"], "priceCurrency": "THB",
+            "unitCode": "MON", "referenceQuantity": {"@type": "QuantitativeValue", "value": 1, "unitCode": "MON"},
+        }
 
     head_extra = f"""
   <base href="/{lang}/" />
@@ -230,7 +238,7 @@ def render_page(template, p, lang, i18n):
     sub(r'<span class="badge" id="detailDeal"></span>', f'<span class="badge" id="detailDeal">{esc(deal_label)}</span>')
     if sold:
         sub(r'<span class="badge sold hide" id="detailSold"></span>',
-            f'<span class="badge sold" id="detailSold">{esc(i18n[lang]["listings"]["sold"])}</span>')
+            f'<span class="badge sold" id="detailSold">{esc(i18n[lang]["listings"]["rented" if item["transaction"] == "location" else "sold"])}</span>')
     sub(r'<h1 class="detail-title" id="detailTitle"></h1>', f'<h1 class="detail-title" id="detailTitle">{esc(title)}</h1>')
     sub(r'<div class="detail-price" id="detailPrice"></div>',
         f'<div class="detail-price{" sold" if sold else ""}" id="detailPrice">{esc(price_text(item["price"], lang, item["transaction"]))}</div>')
@@ -271,7 +279,7 @@ def sitemap_block(props):
                 f'    <xhtml:link rel="alternate" hreflang="x-default" href="{ufr}"/>',
                 f"    <lastmod>{(p.get('_updatedAt') or '')[:10]}</lastmod>",
                 "    <changefreq>weekly</changefreq>",
-                f"    <priority>{'0.5' if p.get('status') == 'vendu' else '0.8'}</priority>",
+                f"    <priority>{'0.5' if p.get('status') in ('vendu', 'loue') else '0.8'}</priority>",
                 "  </url>",
             ]
     lines.append("  " + AUTO_END)

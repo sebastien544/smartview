@@ -363,3 +363,13 @@ img{height:auto}
   .listings-search .search-row .field:nth-child(3),
   .listings-search .search-row .btn{grid-column:1/-1}
 }
+
+/* Achat / Location : boutons au-dessus des filtres de la page annonces */
+.listings-search .deal-toggle{display:inline-flex;gap:4px;margin:0 0 10px;padding:4px;border:1px solid rgba(11,18,32,.14);border-radius:999px;background:#fff}
+.listings-search .deal-toggle label{position:relative;cursor:pointer}
+.listings-search .deal-toggle input{position:absolute;opacity:0;pointer-events:none}
+.listings-search .deal-toggle span{display:inline-block;padding:8px 18px;border-radius:999px;font-weight:800;font-size:14px;color:#0b1220;transition:background .15s ease}
+.listings-search .deal-toggle label:hover span{background:rgba(110,168,255,.12)}
+.listings-search .deal-toggle input:checked+span{background:linear-gradient(135deg,var(--brand),var(--brand2));color:#07101a}
+.listings-search .deal-toggle input:focus-visible+span{outline:2px solid var(--brand);outline-offset:2px}
+@media (max-width:720px){.listings-search .deal-toggle{display:flex;width:100%}.listings-search .deal-toggle label{flex:1;text-align:center}.listings-search .deal-toggle span{display:block;padding:10px 8px}}

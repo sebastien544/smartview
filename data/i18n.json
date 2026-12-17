@@ -76,7 +76,8 @@
       "details": "Détails",
       "visit": "Visiter",
       "homePageTitle": "Biens à la une",
-      "sold": "Vendu"
+      "sold": "Vendu",
+      "rented": "Loué"
     },
     "services": {
       "title": "Pourquoi choisir SmartView",
@@ -348,7 +349,8 @@
       "details": "Details",
       "visit": "Book a viewing",
         "title": "Listings",
-      "sold": "Sold"
+      "sold": "Sold",
+      "rented": "Rented"
     },
     "services": {
       "title": "Why choose SmartView",

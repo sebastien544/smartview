@@ -42,6 +42,11 @@
         </div>
         <div class="listings-search" aria-label="Property search">
          <form id="searchForm" class="" onsubmit="rechercher(event); return false;">
+              <fieldset class="deal-toggle" aria-label="Buy or rent">
+                <label><input type="radio" name="transaction" value="all" checked onchange="onDealChange(this.form)"><span>All</span></label>
+                <label><input type="radio" name="transaction" value="achat" onchange="onDealChange(this.form)"><span>Buy</span></label>
+                <label><input type="radio" name="transaction" value="location" onchange="onDealChange(this.form)"><span>Rent</span></label>
+              </fieldset>
               <div class="search-row">
                 <div class="field">
                   <label for="quartier">Neighborhood</label>
@@ -139,12 +144,40 @@
         return !/khao\s*takiab|takiab\b|nong\s*kae|hin\s*lek\s*fai|black\s*mountain|khao\s*tao/i.test(lbl);
       },
     };
+    // ---- Achat / Location (URL ?transaction=achat|location) ----
+    const BUDGETS = {
+      achat:    [['0:3000000','Under 3,000,000 ฿'],['3000000:8000000','3,000,000 ฿ – 8,000,000 ฿'],['8000000:15000000','8,000,000 ฿ – 15,000,000 ฿'],['15000000:30000000','15,000,000 ฿ – 30,000,000 ฿'],['30000000:','Over 30,000,000 ฿']],
+      location: [['0:15000','Under ฿15,000 /month'],['15000:30000','฿15,000 – ฿30,000 /month'],['30000:60000','฿30,000 – ฿60,000 /month'],['60000:100000','฿60,000 – ฿100,000 /month'],['100000:','Over ฿100,000 /month']],
+    };
+    let activeDeal = new URLSearchParams(location.search).get('transaction');
+    if (activeDeal !== 'achat' && activeDeal !== 'location') activeDeal = null;
+
+    function fillBudgetOptions(deal) {
+      const sel = document.getElementById('budget');
+      if (!sel) return;
+      const keep = sel.value;
+      const opts = BUDGETS[deal === 'location' ? 'location' : 'achat'];
+      sel.innerHTML = '';
+      sel.add(new Option('All budgets', 'all'));
+      opts.forEach(([v, t]) => sel.add(new Option(t, v)));
+      sel.value = opts.some(([v]) => v === keep) ? keep : 'all';
+    }
+
+    function onDealChange(formEl) {
+      const d = new FormData(formEl).get('transaction');
+      fillBudgetOptions(d);
+      formEl.requestSubmit ? formEl.requestSubmit() : rechercher({ preventDefault() {}, target: formEl });
+    }
+
     let activeQuartier = new URLSearchParams(location.search).get('quartier');
     if (activeQuartier && !QUARTIER_MATCHERS[activeQuartier]) activeQuartier = null;
 
     document.addEventListener('DOMContentLoaded', () => {
       const sel = document.getElementById('quartier');
       if (sel && activeQuartier) sel.value = activeQuartier;
+      const radio = document.querySelector('input[name="transaction"][value="' + (activeDeal || 'all') + '"]');
+      if (radio) radio.checked = true;
+      fillBudgetOptions(activeDeal);
     });
 
     function applyAllFilters(baseList, formEl) {
@@ -160,7 +193,11 @@
         const data = new FormData(formEl);
         const type = data.get('type') || 'all';
         const budget = data.get('budget') || 'all';
+        let deal = data.get('transaction') || 'all';
+        // Un budget choisi sans préciser achat/location porte sur les prix de vente
+        if (deal === 'all' && budget !== 'all') deal = 'achat';
         list = list.filter(p => {
+          if (deal !== 'all' && (p.transaction || 'achat') !== deal) return false;
           const matchesType = (type === 'all' || p.type === type);
           let matchesBudget = true;
           if (budget !== 'all') {
@@ -194,6 +231,8 @@
       const url = new URL(location.href);
       if (activeQuartier) url.searchParams.set('quartier', activeQuartier);
       else url.searchParams.delete('quartier');
+      if (activeDeal) url.searchParams.set('transaction', activeDeal);
+      else url.searchParams.delete('transaction');
       url.searchParams.delete('page');
       history.replaceState(null, '', url.toString());
     }
@@ -212,6 +251,8 @@
       e.preventDefault();
       const fq = new FormData(e.target).get('quartier');
       activeQuartier = (fq && fq !== 'all' && QUARTIER_MATCHERS[fq]) ? fq : null;
+      const fd = new FormData(e.target).get('transaction');
+      activeDeal = (fd === 'achat' || fd === 'location') ? fd : null;
       syncQuartierUrl();
       currentList = applyAllFilters(PROPERTIES_LOCALIZED(), e.target);
       renderQuartierChip();
@@ -220,7 +261,9 @@
 
     function reinit() {
       document.getElementById('searchForm').reset();
+      fillBudgetOptions(null);
       activeQuartier = null;
+      activeDeal = null;
       syncQuartierUrl();
       currentList = PROPERTIES_LOCALIZED();
       renderQuartierChip();
@@ -228,6 +271,10 @@
     }
 
     function renderPage(page = currentPage) {
+      if (activeDeal && !window.__dealApplied) {
+        currentList = currentList.filter(p => (p.transaction || 'achat') === activeDeal);
+        window.__dealApplied = true;
+      }
       if (activeQuartier && window.__quartierApplied !== activeQuartier) {
         currentList = currentList.filter(QUARTIER_MATCHERS[activeQuartier]);
         window.__quartierApplied = activeQuartier;
