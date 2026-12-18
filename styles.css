@@ -387,3 +387,7 @@ img{height:auto}
   #burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 }
 @media (max-width:720px) and (prefers-reduced-motion:reduce){.burger span{transition:none}}
+/* Au-dessus de 720px le bouton menu est cache : le menu mobile ne doit jamais
+   s'afficher, meme s'il etait ouvert avant une rotation de l'ecran (sinon la
+   liste restait collee sous la navigation ordinateur). */
+@media (min-width:721px){.mobile-nav{display:none!important}}
