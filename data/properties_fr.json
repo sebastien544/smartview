@@ -3311,7 +3311,7 @@
   "featured": false,
   "status": "disponible",
   "city": "Hua Hin",
-  "area": 0,
+  "area": 140,
   "land": 0,
   "rooms": 4,
   "bedrooms": 2,
@@ -4465,7 +4465,7 @@
   "ref": "HS0144",
   "new": false,
   "featured": false,
-  "status": "disponible",
+  "status": "vendu",
   "city": "Hua Hin",
   "area": 182,
   "land": 0,
@@ -4489,7 +4489,8 @@
   "url": "/fr/biens/villa-avec-piscine-dans-un-emplacement-ideal/",
   "location": {
    "label": "Hua Hin"
-  }
+  },
+  "sold": true
  },
  {
   "id": 101,
@@ -4889,7 +4890,7 @@
   "ref": "HS0047",
   "new": false,
   "featured": false,
-  "status": "disponible",
+  "status": "vendu",
   "city": "Hua Hin",
   "area": 0,
   "land": 0,
@@ -4915,7 +4916,8 @@
   "url": "/fr/biens/villa-moderne-avec-piscine-lagon-hua-hin/",
   "location": {
    "label": "Hua Hin"
-  }
+  },
+  "sold": true
  },
  {
   "id": 111,
@@ -5114,7 +5116,7 @@
   "ref": "HS0048",
   "new": false,
   "featured": false,
-  "status": "disponible",
+  "status": "vendu",
   "city": "Hua Hin",
   "area": 120,
   "land": 0,
@@ -5138,7 +5140,8 @@
   "url": "/fr/biens/villa-moderne-avec-piscine-a-vendre-hua-hin/",
   "location": {
    "label": "Hua Hin"
-  }
+  },
+  "sold": true
  },
  {
   "id": 117,
