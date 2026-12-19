@@ -3275,37 +3275,6 @@
   }
  },
  {
-  "id": 70,
-  "ref": "HS0223",
-  "new": false,
-  "featured": false,
-  "status": "disponible",
-  "city": "Hua Hin",
-  "area": 75,
-  "land": 0,
-  "rooms": 5,
-  "bedrooms": 3,
-  "bathrooms": 2,
-  "year": 0,
-  "type": "maison",
-  "transaction": "achat",
-  "price": 3100000,
-  "currency": "THB",
-  "project": "",
-  "images": [],
-  "tag": "Mountain view",
-  "title": "3-Schlafzimmer-Haus mit Bergblick",
-  "desc": "House in Hua Hin with approximately 75 m² of living area. The property includes 3 bedrooms and 2 bathrooms.",
-  "features": [
-   "3 bedrooms • 2 bathrooms",
-   "Living area 75 m²"
-  ],
-  "url": "/en/properties/maison-3-chambres-avec-vue-montagne/",
-  "location": {
-   "label": "Hua Hin"
-  }
- },
- {
   "id": 71,
   "ref": "HS0224",
   "new": false,
@@ -3341,41 +3310,6 @@
    "Living area 140 m²"
   ],
   "url": "/en/properties/villa-privee-avec-piscine/",
-  "location": {
-   "label": "Hua Hin"
-  }
- },
- {
-  "id": 72,
-  "ref": "HS0211",
-  "new": false,
-  "featured": false,
-  "status": "disponible",
-  "city": "Hua Hin",
-  "area": 0,
-  "land": 0,
-  "rooms": 5,
-  "bedrooms": 2,
-  "bathrooms": 3,
-  "year": 0,
-  "type": "maison",
-  "transaction": "achat",
-  "price": 3300000,
-  "currency": "THB",
-  "project": "",
-  "images": [
-   "https://cdn.sanity.io/images/dnwfnet2/production/1d74457eb3ec459b79d7e3ebf44a124972847021-900x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/fd54a432b037c5896cb7477c1df66c2d418f6911-900x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/b930a55467f8c14343c1b1ea4a96e90bc85d33c0-900x600.webp?w=1600&auto=format&q=75"
-  ],
-  "tag": "House for sale",
-  "title": "Schnäppchen – Geschäftshaus",
-  "desc": "House in Hua Hin with an unspecified living area. The property includes 2 bedrooms and 3 bathrooms.",
-  "features": [
-   "2 bedrooms • 3 bathrooms",
-   "Living area unspecified"
-  ],
-  "url": "/en/properties/maison-commerciale-bonne-affaire/",
   "location": {
    "label": "Hua Hin"
   }
@@ -3989,68 +3923,6 @@
   }
  },
  {
-  "id": 87,
-  "ref": "HS0115",
-  "new": false,
-  "featured": false,
-  "status": "disponible",
-  "city": "Hua Hin",
-  "area": 240,
-  "land": 0,
-  "rooms": 7,
-  "bedrooms": 3,
-  "bathrooms": 4,
-  "year": 0,
-  "type": "maison",
-  "transaction": "achat",
-  "price": 4200000,
-  "currency": "THB",
-  "project": "",
-  "images": [],
-  "tag": "Pool villa",
-  "title": "Private Pool Villa zu verkaufen",
-  "desc": "House in Hua Hin with approximately 240 m² of living area. The property includes 3 bedrooms and 4 bathrooms.",
-  "features": [
-   "3 bedrooms • 4 bathrooms",
-   "Living area 240 m²"
-  ],
-  "url": "/en/properties/villa-privee-avec-piscine-a-vendre/",
-  "location": {
-   "label": "Hua Hin"
-  }
- },
- {
-  "id": 88,
-  "ref": "HS0260",
-  "new": false,
-  "featured": false,
-  "status": "disponible",
-  "city": "Hua Hin",
-  "area": 180,
-  "land": 0,
-  "rooms": 5,
-  "bedrooms": 3,
-  "bathrooms": 2,
-  "year": 0,
-  "type": "maison",
-  "transaction": "achat",
-  "price": 4500000,
-  "currency": "THB",
-  "project": "",
-  "images": [],
-  "tag": "Mountain view",
-  "title": "Charmantes Haus mit 3 Schlafzimmern und Bergblick in Khao Tao",
-  "desc": "House in Hua Hin with approximately 180 m² of living area. The property includes 3 bedrooms and 2 bathrooms.",
-  "features": [
-   "3 bedrooms • 2 bathrooms",
-   "Living area 180 m²"
-  ],
-  "url": "/en/properties/charmante-maison-3-chambres-avec-vue-montagne-a-khao-tao/",
-  "location": {
-   "label": "Hua Hin"
-  }
- },
- {
   "id": 89,
   "ref": "HS0126",
   "new": false,
@@ -4137,37 +4009,6 @@
   "sold": true
  },
  {
-  "id": 92,
-  "ref": "HS0073",
-  "new": false,
-  "featured": false,
-  "status": "disponible",
-  "city": "Hua Hin",
-  "area": 128,
-  "land": 0,
-  "rooms": 5,
-  "bedrooms": 3,
-  "bathrooms": 2,
-  "year": 0,
-  "type": "maison",
-  "transaction": "achat",
-  "price": 4890000,
-  "currency": "THB",
-  "project": "",
-  "images": [],
-  "tag": "Mountain view",
-  "title": "Moderne Villa mit Bergblick",
-  "desc": "House in Hua Hin with approximately 128 m² of living area. The property includes 3 bedrooms and 2 bathrooms.",
-  "features": [
-   "3 bedrooms • 2 bathrooms",
-   "Living area 128 m²"
-  ],
-  "url": "/en/properties/villa-moderne-avec-vue-montagne/",
-  "location": {
-   "label": "Hua Hin"
-  }
- },
- {
   "id": 93,
   "ref": "HS0248",
   "new": false,
@@ -4202,37 +4043,6 @@
    "Living area 110 m²"
   ],
   "url": "/en/properties/maison-a-vendre-en-soi-102-emplacement-ideal/",
-  "location": {
-   "label": "Hua Hin"
-  }
- },
- {
-  "id": 94,
-  "ref": "HS0216",
-  "new": false,
-  "featured": false,
-  "status": "disponible",
-  "city": "Hua Hin",
-  "area": 180,
-  "land": 0,
-  "rooms": 5,
-  "bedrooms": 3,
-  "bathrooms": 2,
-  "year": 0,
-  "type": "maison",
-  "transaction": "achat",
-  "price": 4900000,
-  "currency": "THB",
-  "project": "",
-  "images": [],
-  "tag": "Pool villa",
-  "title": "Moderne Villa mit privatem Pool",
-  "desc": "House in Hua Hin with approximately 180 m² of living area. The property includes 3 bedrooms and 2 bathrooms.",
-  "features": [
-   "3 bedrooms • 2 bathrooms",
-   "Living area 180 m²"
-  ],
-  "url": "/en/properties/villa-moderne-avec-piscine-privee/",
   "location": {
    "label": "Hua Hin"
   }
@@ -4667,37 +4477,6 @@
    "Living area 205 m²"
   ],
   "url": "/en/properties/villa-avec-piscine-3-chambres-moderne/",
-  "location": {
-   "label": "Hua Hin"
-  }
- },
- {
-  "id": 105,
-  "ref": "HS0053",
-  "new": false,
-  "featured": false,
-  "status": "disponible",
-  "city": "Hua Hin",
-  "area": 170,
-  "land": 0,
-  "rooms": 6,
-  "bedrooms": 3,
-  "bathrooms": 3,
-  "year": 0,
-  "type": "maison",
-  "transaction": "achat",
-  "price": 5290000,
-  "currency": "THB",
-  "project": "",
-  "images": [],
-  "tag": "House for sale",
-  "title": "Neubauvilla in Hua Hin",
-  "desc": "House in Hua Hin with approximately 170 m² of living area. The property includes 3 bedrooms and 3 bathrooms.",
-  "features": [
-   "3 bedrooms • 3 bathrooms",
-   "Living area 170 m²"
-  ],
-  "url": "/en/properties/villa-neuve-a-hua-hin/",
   "location": {
    "label": "Hua Hin"
   }
@@ -5143,37 +4922,6 @@
    "label": "Hua Hin"
   },
   "sold": true
- },
- {
-  "id": 117,
-  "ref": "HS0045",
-  "new": false,
-  "featured": false,
-  "status": "disponible",
-  "city": "Hua Hin",
-  "area": 150,
-  "land": 0,
-  "rooms": 5,
-  "bedrooms": 3,
-  "bathrooms": 2,
-  "year": 0,
-  "type": "maison",
-  "transaction": "achat",
-  "price": 5900000,
-  "currency": "THB",
-  "project": "",
-  "images": [],
-  "tag": "Pets allowed",
-  "title": "Pet-friendly villa, Hua Hin",
-  "desc": "House in Hua Hin with approximately 150 m² of living area. The property includes 3 bedrooms and 2 bathrooms.",
-  "features": [
-   "3 bedrooms • 2 bathrooms",
-   "Living area 150 m²"
-  ],
-  "url": "/en/properties/villa-acceptant-les-animaux-hua-hin/",
-  "location": {
-   "label": "Hua Hin"
-  }
  },
  {
   "id": 118,

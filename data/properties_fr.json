@@ -3274,37 +3274,6 @@
   }
  },
  {
-  "id": 70,
-  "ref": "HS0223",
-  "new": false,
-  "featured": false,
-  "status": "disponible",
-  "city": "Hua Hin",
-  "area": 75,
-  "land": 0,
-  "rooms": 5,
-  "bedrooms": 3,
-  "bathrooms": 2,
-  "year": 0,
-  "type": "maison",
-  "transaction": "achat",
-  "price": 3100000,
-  "currency": "THB",
-  "project": "",
-  "images": [],
-  "tag": "Vue montagne",
-  "title": "Maison 3 chambres avec vue montagne",
-  "desc": "Maison à Hua Hin d'environ 75 m² de surface habitable avec vue sur la montagne. Le bien comprend 3 chambres et 2 salles de bain.",
-  "features": [
-   "3 chambres • 2 salles de bain",
-   "Surface habitable 75 m²"
-  ],
-  "url": "/fr/biens/maison-3-chambres-avec-vue-montagne/",
-  "location": {
-   "label": "Hua Hin"
-  }
- },
- {
   "id": 71,
   "ref": "HS0224",
   "new": false,
@@ -3340,41 +3309,6 @@
    "Surface habitable 140 m²"
   ],
   "url": "/fr/biens/villa-privee-avec-piscine/",
-  "location": {
-   "label": "Hua Hin"
-  }
- },
- {
-  "id": 72,
-  "ref": "HS0211",
-  "new": false,
-  "featured": false,
-  "status": "disponible",
-  "city": "Hua Hin",
-  "area": 0,
-  "land": 0,
-  "rooms": 5,
-  "bedrooms": 2,
-  "bathrooms": 3,
-  "year": 0,
-  "type": "maison",
-  "transaction": "achat",
-  "price": 3300000,
-  "currency": "THB",
-  "project": "",
-  "images": [
-   "https://cdn.sanity.io/images/dnwfnet2/production/1d74457eb3ec459b79d7e3ebf44a124972847021-900x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/fd54a432b037c5896cb7477c1df66c2d418f6911-900x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/b930a55467f8c14343c1b1ea4a96e90bc85d33c0-900x600.webp?w=1600&auto=format&q=75"
-  ],
-  "tag": "Maison à vendre",
-  "title": "Maison commerciale – Bonne affaire",
-  "desc": "Maison commerciale à Hua Hin. Le bien comprend 2 chambres et 3 salles de bain.",
-  "features": [
-   "2 chambres • 3 salles de bain",
-   "Surface habitable non précisée"
-  ],
-  "url": "/fr/biens/maison-commerciale-bonne-affaire/",
   "location": {
    "label": "Hua Hin"
   }
@@ -3988,68 +3922,6 @@
   }
  },
  {
-  "id": 87,
-  "ref": "HS0115",
-  "new": false,
-  "featured": false,
-  "status": "disponible",
-  "city": "Hua Hin",
-  "area": 240,
-  "land": 0,
-  "rooms": 7,
-  "bedrooms": 3,
-  "bathrooms": 4,
-  "year": 0,
-  "type": "maison",
-  "transaction": "achat",
-  "price": 4200000,
-  "currency": "THB",
-  "project": "",
-  "images": [],
-  "tag": "Villa avec piscine",
-  "title": "Villa privée avec piscine à vendre",
-  "desc": "Villa privée avec piscine à Hua Hin d'environ 240 m² de surface habitable. Le bien comprend 3 chambres et 4 salles de bain.",
-  "features": [
-   "3 chambres • 4 salles de bain",
-   "Surface habitable 240 m²"
-  ],
-  "url": "/fr/biens/villa-privee-avec-piscine-a-vendre/",
-  "location": {
-   "label": "Hua Hin"
-  }
- },
- {
-  "id": 88,
-  "ref": "HS0260",
-  "new": false,
-  "featured": false,
-  "status": "disponible",
-  "city": "Hua Hin",
-  "area": 180,
-  "land": 0,
-  "rooms": 5,
-  "bedrooms": 3,
-  "bathrooms": 2,
-  "year": 0,
-  "type": "maison",
-  "transaction": "achat",
-  "price": 4500000,
-  "currency": "THB",
-  "project": "",
-  "images": [],
-  "tag": "Vue montagne",
-  "title": "Charmante maison 3 chambres avec vue montagne à Khao Tao",
-  "desc": "Maison à Hua Hin d'environ 180 m² avec vue sur la montagne à Khao Tao. Le bien comprend 3 chambres et 2 salles de bain.",
-  "features": [
-   "3 chambres • 2 salles de bain",
-   "Surface habitable 180 m²"
-  ],
-  "url": "/fr/biens/charmante-maison-3-chambres-avec-vue-montagne-a-khao-tao/",
-  "location": {
-   "label": "Hua Hin"
-  }
- },
- {
   "id": 89,
   "ref": "HS0126",
   "new": false,
@@ -4136,37 +4008,6 @@
   "sold": true
  },
  {
-  "id": 92,
-  "ref": "HS0073",
-  "new": false,
-  "featured": false,
-  "status": "disponible",
-  "city": "Hua Hin",
-  "area": 128,
-  "land": 0,
-  "rooms": 5,
-  "bedrooms": 3,
-  "bathrooms": 2,
-  "year": 0,
-  "type": "maison",
-  "transaction": "achat",
-  "price": 4890000,
-  "currency": "THB",
-  "project": "",
-  "images": [],
-  "tag": "Vue montagne",
-  "title": "Villa moderne avec vue montagne",
-  "desc": "Villa moderne à Hua Hin d'environ 128 m² avec vue sur la montagne. Le bien comprend 3 chambres et 2 salles de bain.",
-  "features": [
-   "3 chambres • 2 salles de bain",
-   "Surface habitable 128 m²"
-  ],
-  "url": "/fr/biens/villa-moderne-avec-vue-montagne/",
-  "location": {
-   "label": "Hua Hin"
-  }
- },
- {
   "id": 93,
   "ref": "HS0248",
   "new": false,
@@ -4201,37 +4042,6 @@
    "Surface habitable 110 m²"
   ],
   "url": "/fr/biens/maison-a-vendre-en-soi-102-emplacement-ideal/",
-  "location": {
-   "label": "Hua Hin"
-  }
- },
- {
-  "id": 94,
-  "ref": "HS0216",
-  "new": false,
-  "featured": false,
-  "status": "disponible",
-  "city": "Hua Hin",
-  "area": 180,
-  "land": 0,
-  "rooms": 5,
-  "bedrooms": 3,
-  "bathrooms": 2,
-  "year": 0,
-  "type": "maison",
-  "transaction": "achat",
-  "price": 4900000,
-  "currency": "THB",
-  "project": "",
-  "images": [],
-  "tag": "Villa avec piscine",
-  "title": "Villa moderne avec piscine privée",
-  "desc": "Villa moderne à Hua Hin d'environ 180 m² avec piscine privée. Le bien comprend 3 chambres et 2 salles de bain.",
-  "features": [
-   "3 chambres • 2 salles de bain",
-   "Surface habitable 180 m²"
-  ],
-  "url": "/fr/biens/villa-moderne-avec-piscine-privee/",
   "location": {
    "label": "Hua Hin"
   }
@@ -4666,37 +4476,6 @@
    "Surface habitable 205 m²"
   ],
   "url": "/fr/biens/villa-avec-piscine-3-chambres-moderne/",
-  "location": {
-   "label": "Hua Hin"
-  }
- },
- {
-  "id": 105,
-  "ref": "HS0053",
-  "new": false,
-  "featured": false,
-  "status": "disponible",
-  "city": "Hua Hin",
-  "area": 170,
-  "land": 0,
-  "rooms": 6,
-  "bedrooms": 3,
-  "bathrooms": 3,
-  "year": 0,
-  "type": "maison",
-  "transaction": "achat",
-  "price": 5290000,
-  "currency": "THB",
-  "project": "",
-  "images": [],
-  "tag": "Maison à vendre",
-  "title": "Villa neuve à Hua Hin",
-  "desc": "Villa neuve à Hua Hin d'environ 170 m² de surface habitable. Le bien comprend 3 chambres et 3 salles de bain.",
-  "features": [
-   "3 chambres • 3 salles de bain",
-   "Surface habitable 170 m²"
-  ],
-  "url": "/fr/biens/villa-neuve-a-hua-hin/",
   "location": {
    "label": "Hua Hin"
   }
@@ -5142,37 +4921,6 @@
    "label": "Hua Hin"
   },
   "sold": true
- },
- {
-  "id": 117,
-  "ref": "HS0045",
-  "new": false,
-  "featured": false,
-  "status": "disponible",
-  "city": "Hua Hin",
-  "area": 150,
-  "land": 0,
-  "rooms": 5,
-  "bedrooms": 3,
-  "bathrooms": 2,
-  "year": 0,
-  "type": "maison",
-  "transaction": "achat",
-  "price": 5900000,
-  "currency": "THB",
-  "project": "",
-  "images": [],
-  "tag": "Animaux acceptés",
-  "title": "Villa acceptant les animaux, Hua Hin",
-  "desc": "Villa à vendre à Hua Hin d'environ 150 m², animaux de compagnie acceptés. Le bien comprend 3 chambres et 2 salles de bain.",
-  "features": [
-   "3 chambres • 2 salles de bain",
-   "Surface habitable 150 m²"
-  ],
-  "url": "/fr/biens/villa-acceptant-les-animaux-hua-hin/",
-  "location": {
-   "label": "Hua Hin"
-  }
  },
  {
   "id": 118,
