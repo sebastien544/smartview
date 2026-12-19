@@ -235,11 +235,13 @@ def render_page(template, p, lang, i18n):
     sub(r'<div class="detail-price" id="detailPrice"></div>',
         f'<div class="detail-price{" sold" if sold else ""}" id="detailPrice">{esc(price_text(item["price"], lang, item["transaction"]))}</div>')
     chips = "".join(f'<span class="chip">{esc(c)}</span>' for c in
-                    [item["city"], f'{item["area"]} {sqm}', rooms_label, type_label])
+                    [c for c in [item["city"], f'{item["area"]} {sqm}' if item["area"] else "", rooms_label, type_label] if c])
     sub(r'<div class="detail-meta" id="detailMeta"></div>', f'<div class="detail-meta" id="detailMeta">{chips}</div>')
-    kv = "".join(f'<div class="kv"><span>{esc(k)}</span><strong>{esc(v)}</strong></div>' for k, v in [
-        (labels["city"], item["city"]), (labels["type"], type_label), (labels["deal"], deal_label),
-        (labels["area"], f'{item["area"]} {sqm}'), (labels["rooms"], rooms_label)])
+    kv_rows = [(labels["city"], item["city"]), (labels["type"], type_label), (labels["deal"], deal_label)]
+    if item["area"]:
+        kv_rows.append((labels["area"], f'{item["area"]} {sqm}'))
+    kv_rows.append((labels["rooms"], rooms_label))
+    kv = "".join(f'<div class="kv"><span>{esc(k)}</span><strong>{esc(v)}</strong></div>' for k, v in kv_rows)
     sub(r'<div class="detail-kv" id="detailKV"></div>', f'<div class="detail-kv" id="detailKV">{kv}</div>')
     # description, features, contact link (plain replacements on known snippets)
     for a, b in [
