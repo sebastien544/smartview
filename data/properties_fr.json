@@ -1,5 +1,49 @@
 [
  {
+  "id": 124928,
+  "ref": "",
+  "new": true,
+  "featured": false,
+  "status": "disponible",
+  "city": "Hua Hin",
+  "area": 0,
+  "land": 0,
+  "rooms": 0,
+  "bedrooms": 2,
+  "bathrooms": 1,
+  "year": 0,
+  "type": "villa",
+  "transaction": "location",
+  "price": 20000,
+  "currency": "THB",
+  "project": "",
+  "images": [
+   "https://cdn.sanity.io/images/dnwfnet2/production/c4719617ae60a924893fdfe23c26962506de86a2-1566x1044.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/a26c6f37560931861735664b37ec226bac5dd01c-1566x1044.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/0eb9e1e1670fed22cb6489154f7ff8a0256af0be-1566x1044.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/5af061ab3278f1638e493603b8b4dc8c787bcb56-1566x1044.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/b47ebd79dc5586ee3d63a73ea7516461422866bb-1566x1044.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/e58326835093e53b19bf2d70037a190c9ed5eb75-1566x1044.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/9256585238dbbdc6c4b2b7ead7804cdaa8cb339a-1044x1566.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/668aee237b9911ae114fdbbd8912d51e650e75c3-1566x1044.jpg?w=1600&auto=format&q=75"
+  ],
+  "tag": "Piscine privée, vue montagne",
+  "title": "Villa avec piscine privée de 2 chambres à louer près de la mer, Hua Hin",
+  "desc": "The Dark Souls Pool Villa est une maison chaleureuse avec piscine privée, proche de la mer à Hua Hin. Ambiance calme, belle vue sur les montagnes et accès facile aux sites touristiques. Elle compte 2 chambres et 1 salle de bain, avec climatisation, chauffe-eau, WiFi gratuit et Smart TV 55 pouces.\n\nLa cuisine à l'occidentale est entièrement équipée : four, bouilloire électrique, cuiseur à riz et grill électrique. Un espace extérieur permet de cuisiner et de se détendre. Idéale pour un couple, une famille ou toute personne qui cherche un séjour privé et reposant près de la plage.\n\nLoyer : 20 000 ฿ par mois pour un bail d'un an, à discuter.",
+  "features": [
+   "2 chambres • 1 salle de bain",
+   "Piscine privée",
+   "Vue sur les montagnes",
+   "Cuisine équipée à l'occidentale",
+   "Espace extérieur pour cuisiner",
+   "WiFi gratuit et climatisation"
+  ],
+  "url": "/fr/biens/villa-avec-piscine-privee-de-2-chambres-a-louer-pres-de-la-mer-hua-hin/",
+  "location": {
+   "label": "Hua Hin"
+  }
+ },
+ {
   "id": 797842,
   "ref": "",
   "new": true,
