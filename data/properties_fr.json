@@ -1,5 +1,54 @@
 [
  {
+  "id": 797842,
+  "ref": "",
+  "new": true,
+  "featured": false,
+  "status": "disponible",
+  "city": "Cha-am",
+  "area": 0,
+  "land": 0,
+  "rooms": 0,
+  "bedrooms": 3,
+  "bathrooms": 4,
+  "year": 0,
+  "type": "villa",
+  "transaction": "location",
+  "price": 37000,
+  "currency": "THB",
+  "project": "",
+  "images": [
+   "https://cdn.sanity.io/images/dnwfnet2/production/7eb81fd3ac13617f94d094a810906245a312e641-1367x768.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/655ade787cb0938a61186e283ed31ce6b7d09c28-1034x768.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/d41f379218ced5095e5b4386503437f9e0c7f6f2-1367x768.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/55d834a58a076867b161c82e22bf965e7cb50ad8-1708x959.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/b431f207b93fd19cc084d800da3b90c748ee751c-1708x959.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/d74411ae086ba7761a15ac5d89acf87fb68dd8a8-959x1708.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/d767d6b89b7f9ea4ffe0d485cc920409005203a4-1044x1566.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/12ad8658015a18678e9c95224266e58237fcb7ec-1708x959.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/b11d3073104f991617c1ed40b34a036f9920946d-1566x1044.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/e959b7292964b0fe1e967d30c4c6eb560536ee4e-1708x959.jpg?w=1600&auto=format&q=75"
+  ],
+  "tag": "Villa avec piscine, meublée",
+  "title": "Villa avec piscine de 3 chambres à louer, Ellie Riviera, Cha-am",
+  "desc": "Villa avec piscine à louer dans le projet Ellie Riviera, à Cha-am, près de Hua Hin. Elle compte 3 chambres et 4 salles de bain. La villa est entièrement meublée et prête à vivre, avec un lave-linge et une cuisine équipée de base. Disponible à partir de mars 2027.\n\nLoyer : 37 000 ฿ par mois pour un bail de 6 mois à 1 an, 40 000 ฿ par mois pour un bail de 3 mois. Compris dans le loyer : meubles, lave-linge, équipement de cuisine de base, charges communes et WiFi. Conditions : 2 mois de dépôt de garantie et 1 mois de loyer payé d'avance pour le dernier mois.",
+  "features": [
+   "3 chambres • 4 salles de bain",
+   "Piscine privée",
+   "Entièrement meublée",
+   "Lave-linge",
+   "Charges communes et WiFi inclus"
+  ],
+  "url": "/fr/biens/villa-avec-piscine-de-3-chambres-a-louer-ellie-riviera-cha-am/",
+  "location": {
+   "label": "Huai Sai Nuea, Cha-am",
+   "coordinates": {
+    "lat": 12.7229348,
+    "lng": 99.8709239
+   }
+  }
+ },
+ {
   "id": 378206,
   "ref": "",
   "new": true,

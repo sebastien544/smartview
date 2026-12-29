@@ -1,5 +1,54 @@
 [
  {
+  "id": 797842,
+  "ref": "",
+  "new": true,
+  "featured": false,
+  "status": "disponible",
+  "city": "Cha-am",
+  "area": 0,
+  "land": 0,
+  "rooms": 0,
+  "bedrooms": 3,
+  "bathrooms": 4,
+  "year": 0,
+  "type": "villa",
+  "transaction": "location",
+  "price": 37000,
+  "currency": "THB",
+  "project": "",
+  "images": [
+   "https://cdn.sanity.io/images/dnwfnet2/production/7eb81fd3ac13617f94d094a810906245a312e641-1367x768.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/655ade787cb0938a61186e283ed31ce6b7d09c28-1034x768.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/d41f379218ced5095e5b4386503437f9e0c7f6f2-1367x768.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/55d834a58a076867b161c82e22bf965e7cb50ad8-1708x959.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/b431f207b93fd19cc084d800da3b90c748ee751c-1708x959.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/d74411ae086ba7761a15ac5d89acf87fb68dd8a8-959x1708.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/d767d6b89b7f9ea4ffe0d485cc920409005203a4-1044x1566.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/12ad8658015a18678e9c95224266e58237fcb7ec-1708x959.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/b11d3073104f991617c1ed40b34a036f9920946d-1566x1044.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/e959b7292964b0fe1e967d30c4c6eb560536ee4e-1708x959.jpg?w=1600&auto=format&q=75"
+  ],
+  "tag": "Pool villa, furnished",
+  "title": "3-bedroom pool villa for rent at Ellie Riviera, Cha-am",
+  "desc": "Pool villa for rent in the Ellie Riviera project in Cha-am, near Hua Hin. It has 3 bedrooms and 4 bathrooms. The villa is fully furnished and ready to move in, with a washing machine and basic kitchen equipment. Available from March 2027.\n\nRent: 37,000 ฿ per month on a 6-month to 1-year lease, 40,000 ฿ per month on a 3-month lease. Included in the rent: furniture, washing machine, basic kitchen equipment, common area fee and Wi-Fi. Terms: 2-month security deposit and 1 month of rent paid in advance for the final month.",
+  "features": [
+   "3 bedrooms • 4 bathrooms",
+   "Private pool",
+   "Fully furnished",
+   "Washing machine",
+   "Common fee and Wi-Fi included"
+  ],
+  "url": "/en/properties/villa-avec-piscine-de-3-chambres-a-louer-ellie-riviera-cha-am/",
+  "location": {
+   "label": "Huai Sai Nuea, Cha-am",
+   "coordinates": {
+    "lat": 12.7229348,
+    "lng": 99.8709239
+   }
+  }
+ },
+ {
   "id": 378206,
   "ref": "",
   "new": true,
