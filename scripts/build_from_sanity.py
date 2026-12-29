@@ -153,7 +153,10 @@ def render_page(template, p, lang, i18n):
     type_key = {"appartement": "apartment", "maison": "house", "villa": "villa"}.get(item["type"], "office")
     type_label = T["type"][type_key]
     deal_label = T["transaction"]["buy" if item["transaction"] == "achat" else "rent"]
-    rooms_label = T["units"]["roomsPlural" if item["bedrooms"] > 1 else "rooms"].replace("{n}", str(item["bedrooms"]))
+    if item["bedrooms"] == 0 and item.get("type") == "appartement":
+        rooms_label = "Studio"
+    else:
+        rooms_label = T["units"]["roomsPlural" if item["bedrooms"] > 1 else "rooms"].replace("{n}", str(item["bedrooms"]))
     sqm = T["units"]["sqm"]
     labels = T["detail"]["labels"]
     sold = item.get("sold", False)
