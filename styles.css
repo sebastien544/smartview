@@ -391,3 +391,6 @@ img{height:auto}
    s'afficher, meme s'il etait ouvert avant une rotation de l'ecran (sinon la
    liste restait collee sous la navigation ordinateur). */
 @media (min-width:721px){.mobile-nav{display:none!important}}
+
+/* Fiche bien (ordinateur) : la description suit directement les photos, la colonne d'infos s'étend sur deux lignes */
+@media (min-width:981px){.detail-gallery{grid-column:1;grid-row:1}.detail-card{grid-column:2;grid-row:1/span 2}.detail-content{grid-column:1;grid-row:2}}
