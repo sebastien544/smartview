@@ -1,5 +1,54 @@
 [
  {
+  "id": 284779,
+  "ref": "",
+  "new": true,
+  "featured": false,
+  "status": "disponible",
+  "city": "Hua Hin",
+  "area": 135,
+  "land": 356,
+  "rooms": 0,
+  "bedrooms": 3,
+  "bathrooms": 2,
+  "year": 0,
+  "type": "villa",
+  "transaction": "location",
+  "price": 30000,
+  "currency": "THB",
+  "project": "",
+  "images": [
+   "https://cdn.sanity.io/images/dnwfnet2/production/0737e967c269262ed1287acbf5cebf3cfe4cf501-1280x716.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/ea6e17001c4dad42df7c02028794cf141a387585-1280x726.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/208a20f284efa57f5ef5deb4f64632007e9ceb24-1280x722.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/393de00bf7986c48fbdd6ef057e22bbdab9c71eb-1280x710.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/8fd922926ac7ec029bd3b1a0b815de7106d43a04-1280x733.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/8a7d8085142c59e6eef521b6bd0e9d31170d7dc1-1280x709.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/bb55c2a9b2bfdb277049c2029d4410b8c452dd2e-1280x728.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/3e2f8b3f827cd58ad79d75e0192c20c8d0f40b97-1280x706.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/22245d6b09867c477e7b610b522fb8e856ca1633-1280x728.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/1f2311d95dafadf4c37c3e014b1f365571fef504-1280x723.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/085807e1fd329d0a7e2c37b0d5d0a6c3c88884a0-1280x725.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/0fd08569071ceec18ebf9921db6964db248960df-1280x725.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/a54020ab66ef6da10668eacc63835a7fe2d5c165-1280x738.jpg?w=1600&auto=format&q=75"
+  ],
+  "tag": "Private pool, pet friendly",
+  "title": "Pet-friendly 3-bedroom private pool villa for rent, Hua Hin",
+  "desc": "Pet-friendly private pool villa for rent. On 356 m² of land (89 sq. wah), it offers 135 m² of living space with 3 bedrooms and 2 bathrooms. It has a Thai kitchen and a Western kitchen, and it is fully furnished and fully equipped with electrical appliances, ready to move in. Available from 12 January 2027.\n\nRent: 30,000 ฿ per month on a 1-year lease, 35,000 ฿ per month on a 6-month lease. Included in the rent: Wi-Fi, pool maintenance and garden maintenance.",
+  "features": [
+   "3 bedrooms • 2 bathrooms",
+   "Private pool",
+   "Pet friendly",
+   "Thai kitchen and Western kitchen",
+   "Fully furnished and equipped",
+   "Wi-Fi, pool and garden maintenance included"
+  ],
+  "url": "/en/properties/villa-avec-piscine-privee-de-3-chambres-a-louer-animaux-acceptes-hua-hin/",
+  "location": {
+   "label": "Hua Hin"
+  }
+ },
+ {
   "id": 124928,
   "ref": "",
   "new": true,
