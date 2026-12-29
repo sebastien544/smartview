@@ -1,5 +1,54 @@
 [
  {
+  "id": 378206,
+  "ref": "",
+  "new": true,
+  "featured": false,
+  "status": "disponible",
+  "city": "Hua Hin",
+  "area": 30,
+  "land": 0,
+  "rooms": 1,
+  "bedrooms": 0,
+  "bathrooms": 1,
+  "year": 0,
+  "type": "appartement",
+  "transaction": "location",
+  "price": 18000,
+  "currency": "THB",
+  "project": "",
+  "images": [
+   "https://cdn.sanity.io/images/dnwfnet2/production/db06f950b635822c4e2399caad67f8cb9303d0d0-960x1706.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/4371e3c0d07c79dec26db314b5d41a3a6daf9c89-960x1706.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/8305f6d8999a020d5dc8cd54dba1737a47c064fe-960x1706.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/b673f8e831917e5f1f4264ceccb50713f3a0be23-1108x1477.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/1f7f11fc51bcf248172570768f92774e35a11b39-1108x1477.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/c11f8c0f440445c6d719bc91aa52daacc3ec5652-1108x1477.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/865339dfad1ac4b5dc64803319c67afd9312afa6-960x1706.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/55180ae9f8f95b3a706eb53af901cb222c42ec03-960x1706.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/a2016fd39341acb9fffd82accfa0d19203b09e19-960x1706.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/e793b8deece322e21e5c37ead2d4a060da8cc67f-1108x1477.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/7e81e1815b9692bd6cacf5039aac966c3e613378-1108x1477.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/a44bebd0e871ca8f214c674a2e551d1657b2d0db-1108x1477.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/afa0d3f98e04ad3fb3645c5f6cce92d23401235f-1108x1477.jpg?w=1600&auto=format&q=75"
+  ],
+  "tag": "Furnished, sea and mountain view",
+  "title": "Furnished studio with sea and mountain views at Supalai Blue Whale, Hua Hin",
+  "desc": "A 30 m² studio on the 5th floor of Supalai Blue Whale in Hua Hin. It faces north, so it stays cool and breezy without direct sun. The unit is fully furnished and equipped: sleeping area with a double bed, living area with sofa and coffee table, TV unit, kitchen with microwave, fridge and kettle, and a balcony with table and chairs overlooking the pool, the sea and the mountains. Free WiFi is included. Ready to move in.\n\nRent: 18,000 ฿ per month on a lease of 12 months or more, 20,000 ฿ per month up to 6 months, 22,000 ฿ per month for 1 to 3 months. Common fees included. Water 25 ฿ per unit, electricity by meter, move-out cleaning 1,000 ฿. Deposit: 2 months plus 1 month in advance for a one-year lease, 1 month plus 1 month in advance for a short lease. No pets, non-smoking.",
+  "features": [
+   "Furnished 30 m² studio",
+   "5th floor, north-facing, cool",
+   "Sea, mountain and pool views",
+   "Balcony with table and chairs",
+   "Equipped kitchen",
+   "Free WiFi"
+  ],
+  "url": "/en/properties/studio-meuble-avec-vue-mer-et-montagne-au-supalai-blue-whale-hua-hin/",
+  "location": {
+   "label": "Hua Hin"
+  }
+ },
+ {
   "id": 123,
   "ref": "TT01",
   "new": true,
