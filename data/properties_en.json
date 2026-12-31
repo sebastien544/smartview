@@ -1,5 +1,49 @@
 [
  {
+  "id": 360379,
+  "ref": "",
+  "new": true,
+  "featured": false,
+  "status": "disponible",
+  "city": "Hua Hin",
+  "area": 0,
+  "land": 260,
+  "rooms": 0,
+  "bedrooms": 3,
+  "bathrooms": 2,
+  "year": 0,
+  "type": "villa",
+  "transaction": "location",
+  "price": 50000,
+  "currency": "THB",
+  "project": "",
+  "images": [
+   "https://cdn.sanity.io/images/dnwfnet2/production/aa99a45f7316463d732a9161028d70f8979590db-1477x1108.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/584e915b54767c31315da38778d3cd7216c9d964-1477x1108.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/78da55c14532199d968d2732071d6db8bb00eadb-1477x1108.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/9d2d643ccf38edb94f6c3b1c7113ef328543e86f-1477x1108.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/8eb1b1f98fb6376faa7b4a437ad232c1bddb7893-1477x1108.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/3e8811602b0409ca3abd8361c04c1c5270346ba0-1477x1108.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/47cfaf9b9f0e4a3789b9ff223353c234ec18a222-1477x1108.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/e244a4c79d1efcceb30c39f7c4e14da255cc1460-1477x1108.jpg?w=1600&auto=format&q=75",
+   "https://cdn.sanity.io/images/dnwfnet2/production/40b439759029d58bbe5fbb771c427dbbf630a622-1477x1108.jpg?w=1600&auto=format&q=75"
+  ],
+  "tag": "Pool villa",
+  "title": "3-bedroom pool villa for rent, Thap Tai, Hua Hin",
+  "desc": "Pool villa for rent in Thap Tai, Hua Hin. On 260 m² of land (65 sq. wah), it has 3 bedrooms and 2 bathrooms. No pets allowed.\n\nRent: 50,000 ฿ per month on a 1-year lease, or 55,000 ฿ per month on a 3-month lease.",
+  "features": [
+   "3 bedrooms • 2 bathrooms",
+   "Swimming pool",
+   "260 m² of land",
+   "1-year or 3-month lease",
+   "No pets"
+  ],
+  "url": "/en/properties/villa-3-chambres-piscine-a-louer-thap-tai-hua-hin/",
+  "location": {
+   "label": "Thap Tai, Hua Hin"
+  }
+ },
+ {
   "id": 977991,
   "ref": "",
   "new": true,
