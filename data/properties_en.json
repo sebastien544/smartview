@@ -3623,53 +3623,6 @@
   }
  },
  {
-  "id": 65,
-  "ref": "HS0078",
-  "new": false,
-  "featured": false,
-  "status": "vendu",
-  "city": "Hua Hin",
-  "area": 114,
-  "land": 0,
-  "rooms": 5,
-  "bedrooms": 3,
-  "bathrooms": 2,
-  "year": 0,
-  "type": "maison",
-  "transaction": "achat",
-  "price": 2900000,
-  "currency": "THB",
-  "project": "",
-  "images": [
-   "https://cdn.sanity.io/images/dnwfnet2/production/d45267dc3a87f1af37add04c93dc6b388e741ccd-1064x798.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/58275acedbb615773ed7a12d04942db178926c35-800x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/9d0f43e3a9e64bcc11c7fe83975d3c4cb81de4d3-800x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/6ae02a0e326978d67987b61153990923c92b40d3-800x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/18c5f4da5309a0942eaf98f204a5255b435d262f-600x800.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/3e445ddcaaa0726d31b4e511c3d6b40b2a52d43b-600x800.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/c2f544bd0f43d8359234f46de4d8a157822a81b1-600x800.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/1fd717724ab26cbb2c384b8b6638197ee15add69-800x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/007a0ece8c6277c24198cde9932480082d4a2dfb-800x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/2bfdaf4c0ab510e5b2d4c3b528f9722023afb372-800x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/be6a8c837e72cf176129fe356944022c2f73acfc-800x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/8194f33c72d2b40da4b560b3a03ac2e4c21e10b2-800x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/bdcac46cd85d4dbf64ddbaace50509e0b2a2dd3a-800x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/65ecc8125b0f08814f76898dd3f6e906b5fbfc29-800x600.webp?w=1600&auto=format&q=75"
-  ],
-  "tag": "House for sale",
-  "title": "Entdecken Sie Eleganz im Village, Hua Hin",
-  "desc": "House in Hua Hin with approximately 114 m² of living area. The property includes 3 bedrooms and 2 bathrooms.",
-  "features": [
-   "3 bedrooms • 2 bathrooms",
-   "Living area 114 m²"
-  ],
-  "url": "/en/properties/maison-elegante-dans-un-village-residentiel-hua-hin/",
-  "location": {
-   "label": "Hua Hin"
-  },
-  "sold": true
- },
- {
   "id": 67,
   "ref": "HS0128",
   "new": false,
@@ -4062,92 +4015,6 @@
   }
  },
  {
-  "id": 78,
-  "ref": "HS0177",
-  "new": false,
-  "featured": false,
-  "status": "vendu",
-  "city": "Hua Hin",
-  "area": 165,
-  "land": 0,
-  "rooms": 5,
-  "bedrooms": 3,
-  "bathrooms": 2,
-  "year": 0,
-  "type": "maison",
-  "transaction": "achat",
-  "price": 3600000,
-  "currency": "THB",
-  "project": "",
-  "images": [
-   "https://cdn.sanity.io/images/dnwfnet2/production/1b1bcfbc8f04ee1b6bcb43df5aa5e6bec33540b1-900x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/78500109b2ede3c3585326f4a09ea7c49753fbbf-900x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/c99cb1b5dba0df9fad29fbef5089d6a346ce2eda-900x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/80db6be8b1379e9fac876f668cd747aaaf8e8c5c-900x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/711104d17c36f749fd4d77450489290079a0aec9-900x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/6039e23e5a5c78e8374def1640c5b67dd11b36a5-900x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/d023ebc1b7261842fbe19016943f93338643920e-900x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/f588cf429aadcd4add96fa8ad8b6a9a56dba6f18-900x600.webp?w=1600&auto=format&q=75"
-  ],
-  "tag": "Close to the beach",
-  "title": "Neu renoviertes Haus in Strandnähe",
-  "desc": "House in Hua Hin with approximately 165 m² of living area. The property includes 3 bedrooms and 2 bathrooms.",
-  "features": [
-   "3 bedrooms • 2 bathrooms",
-   "Living area 165 m²"
-  ],
-  "url": "/en/properties/maison-renovee-proche-de-la-plage/",
-  "location": {
-   "label": "Hua Hin"
-  },
-  "sold": true
- },
- {
-  "id": 79,
-  "ref": "HS0067",
-  "new": false,
-  "featured": false,
-  "status": "vendu",
-  "city": "Hua Hin",
-  "area": 145,
-  "land": 0,
-  "rooms": 5,
-  "bedrooms": 3,
-  "bathrooms": 2,
-  "year": 0,
-  "type": "maison",
-  "transaction": "achat",
-  "price": 3750000,
-  "currency": "THB",
-  "project": "",
-  "images": [
-   "https://cdn.sanity.io/images/dnwfnet2/production/38684a638c9a5786163521f8eda9a4a8ef01b5c2-900x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/e0491d5ebf7e77e231a8aedc0aef4ce7a29031a7-800x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/98c8bd5d1f0620655125c8d9c9a4b1ea18be22d0-800x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/2f81e908172279d8d3e45fcf3357ac0b6d681a5a-800x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/5e0b52d6cc30165ad57a0fd37831a869bf573fb4-800x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/2fa7804258213cdedfd23527f615caa8b769da27-800x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/88f839f01b5bdd6f02b3fadac7d2d38f0314b977-800x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/b8bab979c135b7b17d6f2bdf2c7c0104725a38dc-800x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/aaaf751ed9e801742a0c908d8a1a171e1c36664c-800x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/2dee2af95f336fc58cb9995702e64a7b4381996e-800x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/525bc08f50903c60e6b3c410db0ee7edb9c93ff9-800x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/ec4ca8dd0ec155661e55156370e7650ab13bd217-800x600.webp?w=1600&auto=format&q=75"
-  ],
-  "tag": "House for sale",
-  "title": "Sonderangebot: 2 Immobilien zum Preis von 1",
-  "desc": "House in Hua Hin with approximately 145 m² of living area. The property includes 3 bedrooms and 2 bathrooms.",
-  "features": [
-   "3 bedrooms • 2 bathrooms",
-   "Living area 145 m²"
-  ],
-  "url": "/en/properties/offre-speciale-2-biens-au-prix-d-1/",
-  "location": {
-   "label": "Hua Hin"
-  },
-  "sold": true
- },
- {
   "id": 80,
   "ref": "HS0215",
   "new": false,
@@ -4397,50 +4264,6 @@
   "location": {
    "label": "Hua Hin"
   }
- },
- {
-  "id": 90,
-  "ref": "HS0088",
-  "new": false,
-  "featured": false,
-  "status": "vendu",
-  "city": "Hua Hin",
-  "area": 120,
-  "land": 0,
-  "rooms": 5,
-  "bedrooms": 3,
-  "bathrooms": 2,
-  "year": 0,
-  "type": "maison",
-  "transaction": "achat",
-  "price": 4700000,
-  "currency": "THB",
-  "project": "",
-  "images": [
-   "https://cdn.sanity.io/images/dnwfnet2/production/1018549db5d9712125a6d155f57fdce8bb4f8281-900x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/dd6f9b963262f8e4552a66c60c1fd84ebf7cd804-800x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/a266c7814eb8ad2e9eb2f9a4c209b591dc57441d-800x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/a3899972e1c13280440a400e13c1cf24ebf5e304-800x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/133a49a1e79a2a67862f09bc32ca7742a0d72733-800x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/1b0778a0910cc738d449fde7d7c347a450e933d6-800x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/18228ef39a73e0a767c0dc3596106da33b4f0570-800x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/4d84500bba37e9a0315264f34d6b4f3571a68a97-800x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/ac57bb246a48dec2656b74aacabb9dbd0abe2116-800x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/fc3047f4af6809e1f6c27f7bebd4f79bfb4ecb62-800x600.webp?w=1600&auto=format&q=75",
-   "https://cdn.sanity.io/images/dnwfnet2/production/e3b33ade3b5e875e70805c5f9fa86eae3eb0529e-800x600.webp?w=1600&auto=format&q=75"
-  ],
-  "tag": "Investment",
-  "title": "Erstklassige Investition! Atemberaubende Poolvilla",
-  "desc": "House in Hua Hin with approximately 120 m² of living area. The property includes 3 bedrooms and 2 bathrooms.",
-  "features": [
-   "3 bedrooms • 2 bathrooms",
-   "Living area 120 m²"
-  ],
-  "url": "/en/properties/excellent-investissement-villa-avec-piscine/",
-  "location": {
-   "label": "Hua Hin"
-  },
-  "sold": true
  },
  {
   "id": 93,
